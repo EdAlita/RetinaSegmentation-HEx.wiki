@@ -29,9 +29,11 @@ Welcome to the RetinaSegmentation-HEx wiki!
 
 The logging capabilty pf pur project is to get a runtime history of the code and help us on debuging code. The file should be cretaed in the next structure:
 
-/code/03282023-124502.log
+* /code/03282023-124502.log
 
-Each time that you run the main.py a file is created under the code folder. The name of the file has the next structure:  month+day+year-hour+minute+second.log
+Each time that you run the main.py a file is created under the code folder. The name of the file has the next structure:  
+
+* month+day+year-hour+minute+second.log
 
 You don't need to install a library for this is a build in fucntion of vanilla python.
 
