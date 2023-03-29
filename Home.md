@@ -30,11 +30,14 @@ Welcome to the RetinaSegmentation-HEx wiki!
 ### Research
 - [ ] Evaluate which MAchine Learning tool to use
 - [ ] How to evaluate or model
+- [ ] Difference between Hard and Soft
 ## Team Meetings Notes
 
 #### Mar-29-2023 (Initial team meeting)
 
 1. All team members will research about the subject.
+2. Research the Medical Aspect of the Exodus
+3. 
 
 ## FAQ
 
