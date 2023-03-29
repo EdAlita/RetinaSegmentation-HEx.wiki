@@ -3,6 +3,7 @@ Welcome to the RetinaSegmentation-HEx wiki!
 ## Table of contents
 * [Setup](#setup)
 * [To Do's](#todo)
+* [Team Meetings Notes](#teamMeetingNotes)
 * [FAQ](#faq)
 
 
@@ -15,13 +16,24 @@ Welcome to the RetinaSegmentation-HEx wiki!
         * time
 * First create a file name main.cfg in the next route /code/main.cfg. The first line of the location of the test folder images in your local machine and the second is the trainning.
 ## TO DO's
-
-- [ ] Vein extraction
-- [ ] Filters of the Eye Image to enhance hard and soft Exodus
-- [ ] Binarization of the Image and obtain area of the hard and soft Exodus
+### Coding
+- [ ] Pre-processing of Images
+- [ ] Vein and Arteries Extraction
+- [ ] Extraction of Hard and Soft Exodus
+- [ ] Machine Learning (Gray box)
+- [ ] Evaluation of our work and printing of Results
+### Documentation
+- [ ] Start with the State of the Art.
+- [ ] Introduction and Obejtives.
+- [ ] Decide on format and Star the document.
+### Research
 - [ ] Evaluate which MAchine Learning tool to use
 - [ ] How to evaluate or model
-- [ ] The documentation?
+## Team Meetings Notes
+
+### Mar-29-2023 (Initial team meeting)
+
+
 
 ## FAQ
 
