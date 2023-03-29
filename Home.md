@@ -34,7 +34,7 @@ Welcome to the RetinaSegmentation-HEx wiki!
 
 #### Mar-29-2023 (Initial team meeting)
 
-
+1. All team members will research about the subject.
 
 ## FAQ
 
