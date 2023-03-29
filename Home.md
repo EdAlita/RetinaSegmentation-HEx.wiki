@@ -17,9 +17,10 @@ Welcome to the RetinaSegmentation-HEx wiki!
 * First create a file name main.cfg in the next route /code/main.cfg. The first line of the location of the test folder images in your local machine and the second is the trainning.
 ## TO DO's
 ### Coding
-- [ ] Pre-processing of Images ===Edwing==
-- [ ] Vein and Arteries Extraction ==Edwing==
-- [ ] Extraction of Hard and Soft Exodus
+- [ ] Pre-processing of Images **Edwing**
+- [ ] Vein and Arteries Extraction **Edwing**
+- [ ] Extraction of Hard
+- [ ] Extraction of Soft Exodus
 - [ ] Machine Learning (Gray box)
 - [ ] Evaluation of our work and printing of Results
 ### Documentation
