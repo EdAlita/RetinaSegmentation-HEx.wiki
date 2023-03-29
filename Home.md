@@ -31,7 +31,7 @@ Welcome to the RetinaSegmentation-HEx wiki!
 - [ ] How to evaluate or model
 ## Team Meetings Notes
 
-### Mar-29-2023 (Initial team meeting)
+#### Mar-29-2023 (Initial team meeting)
 
 
 
