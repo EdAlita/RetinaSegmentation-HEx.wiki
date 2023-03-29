@@ -19,14 +19,14 @@ Welcome to the RetinaSegmentation-HEx wiki!
 ### Coding
 - [ ] Pre-processing of Images **Edwing**
 - [ ] Vein and Arteries Extraction **Edwing**
-- [ ] Extraction of Hard
-- [ ] Extraction of Soft Exodus
-- [ ] Machine Learning (Gray box)
-- [ ] Evaluation of our work and printing of Results
+- [ ] Extraction of Hard Exodus **Carmen**
+- [ ] Extraction of Soft Exodus **Jaquie**
+- [ ] Machine Learning (Gray box) **Taibur**
+- [ ] Evaluation of our work and printing of Results **Taibur** 
 ### Documentation
-- [ ] Start with the State of the Art.
-- [ ] Introduction and Obejtives.
-- [ ] Decide on format and Star the document.
+- [ ] Start with the State of the Art. 
+- [ ] Introduction and Obejtives. 
+- [ ] Decide on format and Star the document. 
 ### Research
 - [ ] Evaluate which MAchine Learning tool to use
 - [ ] How to evaluate or model
@@ -37,7 +37,11 @@ Welcome to the RetinaSegmentation-HEx wiki!
 
 1. All team members will research about the subject.
 2. Research the Medical Aspect of the Exodus
-3. 
+3. Nest Reunion will be in the 5th of April
+4. Assign Task.
+5. Ask about the unicasML to the professor.
+
+### Apr-05-2023 (Next Meeting) 
 
 ## FAQ
 
