@@ -18,6 +18,11 @@ Welcome to the RetinaSegmentation-HEx wiki!
 ## TO DO's
 ### Coding
 - [ ] Pre-processing of Images **Edwing**
+ - [x] Ingesting Raw Images
+ - [ ] Green Channel Splitting
+ - [ ] Applied CLAHE
+ - [ ] Denoising image with Non-Local Means
+ - [ ] Inverting Images
 - [ ] Vein and Arteries Extraction **Edwing**
 - [ ] Extraction of Hard Exodus **Carmen**
 - [ ] Extraction of Soft Exodus **Jaquie**
